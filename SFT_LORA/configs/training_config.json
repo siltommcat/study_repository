@@ -1,0 +1,13 @@
+{
+  "model_name": "Qwen/Qwen1.5-1.8B-Chat",
+  "dataset_path": "../input_data/simple_chat_dataset.json",
+  "output_dir": "../output",
+  "batch_size": 2,
+  "epochs": 3,
+  "learning_rate": 2e-4,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "use_4bit_quantization": false,
+  "max_length": 512
+}

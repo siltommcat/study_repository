@@ -1,0 +1,15 @@
+# Base dependencies
+transformers>=4.43.2
+accelerate>=0.27.2
+peft>=0.10.0
+datasets>=2.18.0
+torch>=2.2.0
+torchvision>=0.17.0
+
+# TRL - For SFT training
+trl>=0.8.2
+
+# Other tools
+jsonlines>=3.1.0
+scipy>=1.11.4
+numpy>=1.26.3
